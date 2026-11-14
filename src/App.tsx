@@ -15,7 +15,7 @@ import { PartnerDashboard } from '@/components/PartnerDashboard'
 
 const HOME_TITLE = 'Loki — Your voice. A different sound.'
 const HOME_DESCRIPTION =
-  'Loki changes how your voice sounds in real time on WhatsApp and Telegram calls and voice notes. For privacy, creators and gamers. Free to start on Android.'
+  'Loki changes how your voice sounds in real time on Telegram calls and on WhatsApp and Telegram voice notes. For privacy, creators and gamers. Free to start on Android.'
 
 function setMeta(selector: string, attr: string, content: string) {
   const el = document.head.querySelector(selector)

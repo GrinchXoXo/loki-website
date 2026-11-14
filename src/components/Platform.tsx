@@ -528,7 +528,7 @@ const views: Array<{
     label: 'Live calls',
     icon: 'respond',
     caption:
-      'Transform your voice in real time during WhatsApp and Telegram calls. A one-time setup with Shizuku gets your phone ready.',
+      'Transform your voice in real time during Telegram calls. A one-time setup with Shizuku gets your phone ready.',
     View: CostView,
     fit: { x: 144, y: 34, w: 312, h: 200 },
   },

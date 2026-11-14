@@ -34,8 +34,8 @@ export function Hero() {
 
         <div className="mt-10 grid gap-10 md:mt-12 xl:mt-10 xl:grid-cols-[672px_1fr] xl:gap-0">
           <Reveal as="p" delay={420} className="max-w-[560px] text-[18px] leading-[1.6] text-muted md:text-[20px] md:leading-[30px]">
-            Loki changes how your voice sounds, live on WhatsApp and Telegram calls and in voice notes. Keep your real
-            voice private, give your content a character, or play with friends.
+            Loki changes how your voice sounds, live on Telegram calls and in WhatsApp and Telegram voice notes. Keep
+            your real voice private, give your content a character, or play with friends.
           </Reveal>
           <Reveal delay={560} className="flex flex-col gap-6 xl:gap-4">
             <div className="flex flex-col items-start gap-7 sm:flex-row sm:items-center sm:gap-8">
@@ -376,8 +376,8 @@ const Histogram = memo(function Histogram({
 /* ------------------------------------------------------------------ */
 
 const platforms: Array<{ name: string; icon: IconName; tag?: string }> = [
-  { name: 'Voice notes', icon: 'chat' },
-  { name: 'WhatsApp calls', icon: 'respond', tag: 'Real-time' },
+  { name: 'WhatsApp voice notes', icon: 'chat' },
+  { name: 'Telegram voice notes', icon: 'respond' },
   { name: 'Telegram calls', icon: 'respond', tag: 'Real-time' },
 ]
 

@@ -22,7 +22,7 @@ const quotes: Array<{ tag: string; icon: IconName; title: string; text: string; 
     tag: 'Live calls',
     icon: 'respond',
     title: 'Live-call users',
-    text: 'Tell us how real-time voice works on your WhatsApp and Telegram calls, so every phone gets the same smooth call.',
+    text: 'Tell us how real-time voice works on your Telegram calls, so every phone gets the same smooth call.',
     href: LINKS.feedback,
   },
   {
@@ -269,7 +269,7 @@ function PlanBody({ plan, price, featured }: { plan: (typeof PLANS)[number]; pri
       <div className="mt-8 border-t border-line pt-8">
         <p className="text-[14px] text-muted">Includes:</p>
         <ul className="mt-5 space-y-3">
-          {[`${formatHours(plan.minutes)} of voice changing`, 'WhatsApp and Telegram, calls and voice notes', `Use within ${plan.days} days`].map((f) => (
+          {[`${formatHours(plan.minutes)} of voice changing`, 'Telegram calls, WhatsApp and Telegram voice notes', `Use within ${plan.days} days`].map((f) => (
             <li key={f} className="flex items-center gap-3 text-[14px] text-ink">
               <Pixel name="check" size={2} className={featured ? 'text-accent' : 'text-ink'} />
               {f}

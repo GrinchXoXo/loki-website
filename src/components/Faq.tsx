@@ -32,6 +32,10 @@ const faqs = [
     a: 'Live calls need Android 13 or newer and a one-time setup in the app. Voice notes work on Android 8 and newer.',
   },
   {
+    q: 'Does Loki work on WhatsApp calls?',
+    a: 'Not yet. Today Loki works on Telegram calls and on WhatsApp and Telegram voice notes. WhatsApp calls are coming in a future app update.',
+  },
+  {
     q: 'Is Loki available to everyone?',
     a: `Yes. Anyone with an Android phone can download Loki. The first account on each phone gets ${FREE_MINUTES} free minutes.`,
   },

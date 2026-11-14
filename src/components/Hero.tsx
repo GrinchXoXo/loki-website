@@ -379,6 +379,7 @@ const platforms: Array<{ name: string; icon: IconName; tag?: string }> = [
   { name: 'WhatsApp voice notes', icon: 'chat' },
   { name: 'Telegram voice notes', icon: 'respond' },
   { name: 'Telegram calls', icon: 'respond', tag: 'Real-time' },
+  { name: 'WhatsApp calls', icon: 'respond', tag: 'Coming soon' },
 ]
 
 export function Logos() {

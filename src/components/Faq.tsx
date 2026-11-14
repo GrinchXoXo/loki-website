@@ -28,6 +28,10 @@ const faqs = [
     a: 'Yes, on Telegram calls. Loki converts your voice in real time while you talk.',
   },
   {
+    q: 'Which phones support live calls?',
+    a: 'Live calls need Android 13 or newer and a one-time setup in the app. Voice notes work on Android 8 and newer.',
+  },
+  {
     q: 'Is Loki available to everyone?',
     a: `Yes. Anyone with an Android phone can download Loki. The first account on each phone gets ${FREE_MINUTES} free minutes.`,
   },

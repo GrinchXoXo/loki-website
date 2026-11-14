@@ -269,7 +269,7 @@ function PlanBody({ plan, price, featured }: { plan: (typeof PLANS)[number]; pri
       <div className="mt-8 border-t border-line pt-8">
         <p className="text-[14px] text-muted">Includes:</p>
         <ul className="mt-5 space-y-3">
-          {[`${formatHours(plan.minutes)} of voice changing`, 'Telegram calls, WhatsApp and Telegram voice notes', `Use within ${plan.days} days`].map((f) => (
+          {[`${formatHours(plan.minutes)} of voice changing`, ...(plan.note ? [plan.note] : []), 'Telegram calls, WhatsApp and Telegram voice notes', `Use within ${plan.days} days`].map((f) => (
             <li key={f} className="flex items-center gap-3 text-[14px] text-ink">
               <Pixel name="check" size={2} className={featured ? 'text-accent' : 'text-ink'} />
               {f}

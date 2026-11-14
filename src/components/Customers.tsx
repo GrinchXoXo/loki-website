@@ -237,7 +237,7 @@ export function Pricing() {
             )
           })}
         </div>
-        <p className="mt-5 px-4 text-[12px] text-muted md:px-6 lg:px-0">Pay inside the app with your card or bank transfer. Prices are in naira.</p>
+        <p className="mt-5 px-4 text-[12px] text-muted md:px-6 lg:px-0">Secure checkout by Bachs (card or bank transfer). Prices are in naira.</p>
       </div>
     </Section>
   )

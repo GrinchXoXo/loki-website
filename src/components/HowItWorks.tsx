@@ -32,8 +32,8 @@ const steps: Step[] = [
   },
   {
     title: ['Speak', 'on live calls'],
-    chip: 'Real-time · WhatsApp & Telegram calls',
-    body: "Talk in your new voice on WhatsApp and Telegram calls, converted in real time. A one-time setup gets your phone ready, and Loki checks everything is in place before you call.",
+    chip: 'Real-time · Telegram calls',
+    body: "Talk in your new voice on Telegram calls, converted in real time. A one-time setup gets your phone ready, and Loki checks everything is in place before you call.",
     Scene: MonitorScene,
   },
 ]

@@ -22,7 +22,7 @@ const quotes: Array<{ tag: string; icon: IconName; title: string; text: string; 
     tag: 'Live calls',
     icon: 'respond',
     title: 'Live-call users',
-    text: 'Tell us how real-time voice works on your WhatsApp and Telegram calls, so every phone gets the same smooth call.',
+    text: 'Tell us how real-time voice works on your Telegram calls, so every phone gets the same smooth call.',
     href: LINKS.feedback,
   },
   {
@@ -237,7 +237,7 @@ export function Pricing() {
             )
           })}
         </div>
-        <p className="mt-5 px-4 text-[12px] text-muted md:px-6 lg:px-0">Pay inside the app with your card or bank transfer. Prices are in naira.</p>
+        <p className="mt-5 px-4 text-[12px] text-muted md:px-6 lg:px-0">Secure checkout by Bachs (card or bank transfer). Prices are in naira.</p>
       </div>
     </Section>
   )
@@ -269,7 +269,7 @@ function PlanBody({ plan, price, featured }: { plan: (typeof PLANS)[number]; pri
       <div className="mt-8 border-t border-line pt-8">
         <p className="text-[14px] text-muted">Includes:</p>
         <ul className="mt-5 space-y-3">
-          {[`${formatHours(plan.minutes)} of voice changing`, 'WhatsApp and Telegram, calls and voice notes', `Use within ${plan.days} days`].map((f) => (
+          {[`${formatHours(plan.minutes)} of voice changing`, ...(plan.note ? [plan.note] : []), 'Telegram calls, WhatsApp and Telegram voice notes', `Use within ${plan.days} days`].map((f) => (
             <li key={f} className="flex items-center gap-3 text-[14px] text-ink">
               <Pixel name="check" size={2} className={featured ? 'text-accent' : 'text-ink'} />
               {f}

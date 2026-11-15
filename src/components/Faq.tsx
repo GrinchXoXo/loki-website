@@ -13,11 +13,11 @@ import { FREE_MINUTES } from '@/lib/plans'
 const faqs = [
   {
     q: 'What is Loki?',
-    a: 'Loki is an Android app that changes how your voice sounds, in real time, on WhatsApp and Telegram calls and in voice notes. People use it to keep their real voice private with strangers, to create characters for videos, skits and streams, and to have fun on calls with friends.',
+    a: 'Loki is an Android app that changes how your voice sounds, in real time on Telegram calls and in WhatsApp and Telegram voice notes. People use it to keep their real voice private with strangers, to create characters for videos, skits and streams, and to have fun on calls with friends.',
   },
   {
     q: 'Which apps does Loki support?',
-    a: 'WhatsApp and Telegram, for both voice notes and live calls. Live calls need a one-time setup on your phone.',
+    a: 'WhatsApp and Telegram for voice notes; Telegram only for live calls. Live calls need a one-time setup on your phone.',
   },
   {
     q: 'How do I set up Loki?',
@@ -25,7 +25,15 @@ const faqs = [
   },
   {
     q: 'Does Loki work during live calls?',
-    a: 'Yes, on WhatsApp and Telegram calls. Loki converts your voice in real time while you talk.',
+    a: 'Yes, on Telegram calls. Loki converts your voice in real time while you talk.',
+  },
+  {
+    q: 'Which phones support live calls?',
+    a: 'Live calls need Android 13 or newer and a one-time setup in the app. Voice notes work on Android 8 and newer.',
+  },
+  {
+    q: 'Does Loki work on WhatsApp calls?',
+    a: 'Not yet. Today Loki works on Telegram calls and on WhatsApp and Telegram voice notes. WhatsApp calls are coming in a future app update.',
   },
   {
     q: 'Is Loki available to everyone?',

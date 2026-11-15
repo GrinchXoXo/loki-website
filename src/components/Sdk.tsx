@@ -142,7 +142,7 @@ export function Sdk() {
 
 const facts = [
   { label: 'Voice-note workflows', value: 'WhatsApp and Telegram' },
-  { label: 'Live calls', value: 'WhatsApp and Telegram' },
+  { label: 'Live calls', value: 'Telegram only' },
   { label: 'Setup', value: 'Android 8+ · live calls on 13+' },
   { label: 'Availability', value: 'Free to start' },
 ]

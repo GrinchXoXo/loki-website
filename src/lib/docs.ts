@@ -40,7 +40,7 @@ export const PRIVACY: Doc = {
             'Account details: your email address, display name, username, and profile photo if you add one. Sign-in is handled by Google Firebase.',
             'Voice recordings you save as voices: the 45–60 second clips you record or upload to create a voice.',
             'Usage: when you convert, for how long, and which voice you used, so we can count your minutes.',
-            'Payments: what you bought, when, and the amount. Card and bank details are handled by our payment provider; we never see or store them.',
+            'Payments: what you bought, when, and the amount. Card and bank details go through a secure checkout by Bachs (card or bank transfer); we never see or store them.',
             'Support messages you send us.',
           ],
         },
@@ -174,9 +174,9 @@ export const TERMS: Doc = {
       title: 'Free minutes and plans',
       body: [
         `Each phone gets ${FREE_MINUTES} free minutes once, when the first account is created on it.`,
-        'Paid minutes come in one-off packs: Starter 60 min ₦15,000 (30 days), Plus 180 min ₦40,000 (45 days), Pro 360 min ₦70,000 (60 days), and Max 720 min ₦120,000 (90 days).',
+        'Paid minutes come in one-off packs: Mini 15 min ₦3,000 (14 days), Starter 60 min ₦10,000 (30 days), Plus 180 min ₦25,000 (45 days), and Pro 400 min ₦45,000 (60 days).',
         'Each pack’s minutes expire at the end of its own validity period. Buying again adds a new pack. Minutes that expire soonest are used first. Packs never renew automatically.',
-        'Payments are processed by our payment provider, whose terms also apply.',
+        'Payments go through a secure checkout by Bachs (card or bank transfer); Bachs’ terms also apply.',
       ],
     },
     {
@@ -225,7 +225,7 @@ export const SETUP: Doc = {
   path: '/setup',
   chip: 'Setup guide',
   title: 'Set up Loki',
-  intro: 'From download to your first converted voice note, then live calls on WhatsApp and Telegram.',
+  intro: 'From download to your first converted voice note, then live calls on Telegram.',
   sections: [
     {
       id: 'phone',

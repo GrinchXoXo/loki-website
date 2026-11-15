@@ -6,7 +6,7 @@ import { Brackets, Reveal, Section, Words } from '@/components/ui'
 const items = [
   'Voice notes on WhatsApp and Telegram',
   'Audio capture and conversion pipeline',
-  'Real-time routing for WhatsApp and Telegram calls',
+  'Real-time routing for Telegram calls',
   'Session cleanup and microphone restoration',
   'Readiness checks before every live call',
 ]

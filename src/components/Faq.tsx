@@ -21,7 +21,7 @@ const faqs = [
   },
   {
     q: 'How do I set up Loki?',
-    a: "Tap Get Loki to download the app, open the file, and allow your browser to install apps if Android asks. Then open Loki, create your account, and choose a voice. For live calls, the in-app guide walks you through a one-time Shizuku setup and checks your phone is ready.",
+    a: "Tap Get Loki to download the app, open the file, and allow your browser to install apps if Android asks. If Google Play Protect shows a warning, tap Install anyway: Loki is installed from this site rather than the Play Store. Then open Loki, create your account, and choose a voice. For live calls, the in-app guide walks you through a one-time Shizuku setup and checks your phone is ready.",
   },
   {
     q: 'Does Loki work during live calls?',
